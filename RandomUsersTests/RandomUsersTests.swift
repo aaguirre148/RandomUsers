@@ -8,7 +8,7 @@
 import XCTest
 @testable import RandomUsers
 
-final class RandomUsersTests: XCTestCase {
+class RandomUsersTests: XCTestCase {
     func testUserModel() throws {
        let jsonData = getTestJSONData()
 
